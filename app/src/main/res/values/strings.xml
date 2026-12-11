@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">USSD Ninja</string>
+    <string name="a11y_label">USSD Ninja Helper</string>
+    <string name="a11y_description">Lets USSD Ninja read the phone\'s USSD pop-up, type your stored reply number into it and press Send/OK. It only acts while a run is active and only on phone/dialer windows.</string>
+</resources>
